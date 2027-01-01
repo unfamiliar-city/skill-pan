@@ -2,7 +2,7 @@
 
 A lightweight micro-skill to pan chat logs and transcripts for signal.
 
-Pass after pass, it adds what was missed and corrects what was wrong, until two passes in a row change nothing — washing away the noise until only the gold is left.
+Pass after pass, it adds what was missed and corrects what was wrong, until a pass changes nothing material — washing away the noise until only the gold is left.
 
 ## Install
 
